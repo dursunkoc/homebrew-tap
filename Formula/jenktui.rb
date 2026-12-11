@@ -5,21 +5,21 @@
 class Jenktui < Formula
   desc "Terminal UI for Jenkins"
   homepage "https://github.com/dursunkoc/jenktui"
-  version "0.6.0"
+  version "0.6.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dursunkoc/jenktui/releases/download/v0.6.0/jenktui_0.6.0_darwin_amd64.tar.gz"
-      sha256 "44cdbd80a01a8d4716fa1762ac83b40ac2b5ecfd70d13bec4aa63b787742fea2"
+      url "https://github.com/dursunkoc/jenktui/releases/download/v0.6.1/jenktui_0.6.1_darwin_amd64.tar.gz"
+      sha256 "fb9197ffb4710b5ff9213c1e4eea3cd88f0554c22260bf2c65ab77ae1e4d070a"
 
       define_method(:install) do
         bin.install "jenktui"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dursunkoc/jenktui/releases/download/v0.6.0/jenktui_0.6.0_darwin_arm64.tar.gz"
-      sha256 "0172767f73f27c5d20fd7d44ba675ffa833a13c9c566eb7935c5caa94334990f"
+      url "https://github.com/dursunkoc/jenktui/releases/download/v0.6.1/jenktui_0.6.1_darwin_arm64.tar.gz"
+      sha256 "c991279df90dc015981203cfc1a427f27555345b22724190f1cf0603fd8e82a4"
 
       define_method(:install) do
         bin.install "jenktui"
@@ -29,15 +29,15 @@ class Jenktui < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dursunkoc/jenktui/releases/download/v0.6.0/jenktui_0.6.0_linux_amd64.tar.gz"
-      sha256 "9a55bbcdef5ea15d8787574d542afaa08980b241fb675bb3d9d4bddc10b0feb6"
+      url "https://github.com/dursunkoc/jenktui/releases/download/v0.6.1/jenktui_0.6.1_linux_amd64.tar.gz"
+      sha256 "1f1f10ca4a32d2a9aeaf9be4878dae8a81b68f2fb9b179f51a414a78df4c743d"
       define_method(:install) do
         bin.install "jenktui"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dursunkoc/jenktui/releases/download/v0.6.0/jenktui_0.6.0_linux_arm64.tar.gz"
-      sha256 "5dcfe5ee200d3652d6d53cfefd77f2560a2d6c334e6432299aaca96ec480041e"
+      url "https://github.com/dursunkoc/jenktui/releases/download/v0.6.1/jenktui_0.6.1_linux_arm64.tar.gz"
+      sha256 "12aa756115d6f80718b461f710a7480f741360a9642f4423caa64db2d84f4b57"
       define_method(:install) do
         bin.install "jenktui"
       end
